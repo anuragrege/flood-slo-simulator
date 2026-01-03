@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Multi-UAV Flood Mapping using SLO</title>
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Multi-UAV Coordination for Flood Mapping using Snow Leopard Optimization</h1>
+
+  <div class="controls">
+  <select id="locationSelect"></select>
+  <button id="goBtn">GO</button>
+  <button id="expandBtn">Expand Flood Area</button>
+  <button id="goAgainBtn">GO AGAIN</button>
+</div>
+
+
+  <div id="map"></div>
+<h2>Drone Fitness Values (Distance to Flood Region)</h2>
+<table id="fitnessTable">
+  <thead>
+    <tr>
+      <th>Drone ID</th>
+      <th>Fitness (meters)</th>
+    </tr>
+  </thead>
+  <tbody></tbody>
+</table>
+
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- Project JS -->
+  <script src="map.js"></script>
+  <script src="flood.js"></script>
+  <script src="drones.js"></script>
+  <script src="slo.js"></script>
+
+</body>
+</html>

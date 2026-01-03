@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #1c1c1e;
+  color: white;
+  text-align: center;
+}
+
+h1 {
+  margin: 15px 0;
+  font-size: 26px;
+}
+
+.controls {
+  margin-bottom: 10px;
+}
+
+select, button {
+  padding: 8px 12px;
+  margin: 5px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+}
+
+button {
+  background-color: #03045e;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #023e8a;
+}
+
+#map {
+  height: 80vh;
+  width: 90%;
+  margin: auto;
+  border-radius: 12px;
+  border: 3px solid white;
+}
+
+h2 {
+  margin-top: 15px;
+}
+
+table {
+  width: 60%;
+  margin: 10px auto 30px auto;
+  border-collapse: collapse;
+  background-color: #03045e;
+}
+
+th, td {
+  padding: 8px;
+  border: 1px solid white;
+  color: white;
+}
+
+th {
+  background-color: #023e8a;
+}
